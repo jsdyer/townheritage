@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build an unlisted, noindex review prototype."""
+"""Build the public Town Heritage gallery."""
 import argparse
 import json
 from pathlib import Path
@@ -14,7 +14,7 @@ def build(root=ROOT, require_data=False):
     snapshot = json.loads(data_path.read_text()) if data_path.exists() else {"version":1,"capturedAt":None,"records":[],"collections":[],"mode":"not-configured"}
     if not isinstance(snapshot.get("records"), list) or not isinstance(snapshot.get("collections"), list):
         raise ValueError("Invalid snapshot")
-    if require_data and (not snapshot.get("capturedAt") or not snapshot.get("requests")):
+    if require_data and (not snapshot["records"] or not snapshot.get("capturedAt") or not snapshot.get("requests")):
         raise ValueError("Capture provenance is required")
     output = root / "dist"
     if output.is_symlink() or any(p.is_symlink() for p in (root / "web").rglob("*")):
@@ -25,8 +25,8 @@ def build(root=ROOT, require_data=False):
     (output / "data").mkdir(exist_ok=True)
     (output / "data/europeana.json").write_text(json.dumps(snapshot, ensure_ascii=False, separators=(",", ":")))
     (output / ".nojekyll").touch()
-    (output / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
-    print("Built unlisted Town Heritage prototype")
+    (output / "robots.txt").write_text("User-agent: *\nAllow: /\n")
+    print("Built Town Heritage")
 
 
 if __name__ == "__main__":

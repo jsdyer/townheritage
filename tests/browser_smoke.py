@@ -37,7 +37,9 @@ def main():
                 page.goto(f'http://127.0.0.1:{server.server_port}/townheritage/')
                 page.locator('.card').first.wait_for()
                 assert page.locator('.card').count()==2
-                assert page.locator('meta[name="robots"]').get_attribute('content')=='noindex,nofollow,noarchive'
+                assert not page.locator('meta[name="robots"][content*="noindex"]').count()
+                assert page.locator('link[rel="canonical"]').get_attribute('href')=='https://coolcode.ca/townheritage/'
+                assert page.request.get(page.url+'robots.txt').text()=='User-agent: *\nAllow: /\n'
                 page.locator('#query').fill('Harbour')
                 assert page.locator('.card').count()==1
                 page.get_by_role('button',name='Save Harbour study',exact=True).click()

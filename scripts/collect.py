@@ -92,7 +92,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 def fetch(query, rows, key):
     params = {"query":query,"qf":"TYPE:IMAGE","reusability":"open","thumbnail":"true","profile":"rich","rows":rows}
-    request = Request(ENDPOINT + "?" + urlencode(params), headers={"X-Api-Key":key,"Accept":"application/json","User-Agent":"TownHeritagePrototype/1.0 (+https://github.com/jsdyer/townheritage)"})
+    request = Request(ENDPOINT + "?" + urlencode(params), headers={"X-Api-Key":key,"Accept":"application/json","User-Agent":"TownHeritage/1.0 (+https://github.com/jsdyer/townheritage)"})
     try:
         with build_opener(NoRedirect()).open(request, timeout=35) as response:
             payload = response.read(MAX_BYTES + 1)
@@ -150,7 +150,7 @@ def collect(config, key, fetcher=fetch, sleeper=time.sleep):
         print(f"Captured {collection['id']}: {kept} reusable records")
     if not records:
         raise ValueError("No reusable records passed validation; previous deployment preserved")
-    result = {"version":1,"capturedAt":datetime.now(timezone.utc).isoformat(),"source":"Europeana Search API","mode":"manual-review-prototype","filters":{"type":"IMAGE","reusability":"open","thumbnail":True},"requests":len(collections),"rowsPerCollection":rows,"collections":captures,"records":list(records.values())}
+    result = {"version":1,"capturedAt":datetime.now(timezone.utc).isoformat(),"source":"Europeana Search API","mode":"manual","filters":{"type":"IMAGE","reusability":"open","thumbnail":True},"requests":len(collections),"rowsPerCollection":rows,"collections":captures,"records":list(records.values())}
     if key and key in json.dumps(result, ensure_ascii=False):
         raise ValueError("Credential detected in output; nothing written")
     return result

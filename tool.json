@@ -1,14 +1,29 @@
 {
-  "id":"townheritage",
-  "title":"Town Heritage",
-  "description":"Explore place-related images in European museums and archives, with source evidence and reusable-image rights.",
-  "category":"places",
-  "tags":["archives","europeana","heritage","museums"],
-  "icon":"archive",
-  "url":"/townheritage/",
-  "source":"https://github.com/jsdyer/townheritage",
-  "hosting":"project",
-  "access":"browser",
-  "visibility":"unlisted-prototype",
-  "data_info":{"mode":"snapshot","detail":"Manual, bounded Europeana Search API samples using a personal key for project review."}
+  "id": "townheritage",
+  "title": "Town Heritage",
+  "description": "Explore photographs, prints and objects linked to Canadian and European places in Europeana. Check the source and image rights for each record.",
+  "category": "places",
+  "tags": [
+    "Europeana",
+    "museum collections",
+    "historic photographs",
+    "archives",
+    "Halifax",
+    "Nova Scotia",
+    "Vancouver",
+    "Langley",
+    "Edinburgh",
+    "Amsterdam",
+    "image rights"
+  ],
+  "icon": "landmark",
+  "url": "/townheritage/",
+  "source": "https://github.com/jsdyer/townheritage",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "snapshot",
+    "detail": "Selected Europeana Search API image records with provider links, recorded dates and item rights.",
+    "cadence": "Manual captures when the place selections are reviewed. The gallery shows the capture date."
+  }
 }
