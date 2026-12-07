@@ -4,7 +4,7 @@
 
 <!-- coolcode:guide -->
 Choose Halifax or Vancouver, then select a decade and open a record to see why it matched. Check the supplying institution and rights statement before reusing an image. Save records in this browser or export citations.
-[Galway through historic postcards](https://coolcode.ca/townheritage/galway/) — Start at Salthill, then compare six views of the Spanish Arch. Look for changes in the people, framing and colour before trying to put the cards in order.
+Galway through historic postcards — Start at Salthill, then compare six views of the Spanish Arch. Look for changes in the people, framing and colour before trying to put the cards in order.
 <!-- /coolcode:guide -->
 
 ## What it does
