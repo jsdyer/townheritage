@@ -4,6 +4,7 @@
 
 <!-- coolcode:guide -->
 Choose Halifax or Vancouver, then select a decade and open a record to see why it matched. Check the supplying institution and rights statement before reusing an image. Save records in this browser or export citations.
+[Galway through historic postcards](https://coolcode.ca/townheritage/galway/) — Start at Salthill, then compare six views of the Spanish Arch. Look for changes in the people, framing and colour before trying to put the cards in order.
 <!-- /coolcode:guide -->
 
 ## What it does
@@ -64,3 +65,5 @@ This independent application is not endorsed by Europeana. Europeana and source 
 ## Credential regression checks
 
 Tests simulate Europeana echoing a fake key in a successful response and in error JSON. The full collect/build test verifies that the fake key is absent from every published file and captured log. `X-Api-Key` is the only credential transport; raw responses are never retained.
+
+The Galway gallery credits each source in selectable text. The museum cards remain external. Only the Commons Salthill scan and three Library of Congress previews are served locally. No Europeana credentials are needed for these records.
