@@ -66,6 +66,21 @@ def main():
                 assert download.value.suggested_filename=='town-heritage-citations.txt'
                 page.set_viewport_size({'width':390,'height':844})
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.goto(f'http://127.0.0.1:{server.server_port}/townheritage/world-heritage/')
+                page.locator('#panel').wait_for()
+                assert page.locator('article').count()==12
+                page.locator('#country').select_option('Canada')
+                assert page.locator('article').count()==2
+                page.locator('#canada').click()
+                assert page.locator('article').count()==22
+                page.locator('#shared').click()
+                assert '51 sites' in page.locator('#count').inner_text()
+                page.locator('#year').select_option('1978')
+                assert 'year=1978' in page.url
+                page.set_viewport_size({'width':320,'height':820})
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                page.locator('#original').click()
+                page.screenshot(path=str(Path(temporary)/'timeline-qa.png'))
                 assert not errors,errors
                 browser.close()
         finally:

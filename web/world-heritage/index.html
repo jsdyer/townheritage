@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Heritage sites by year and country · Town Heritage</title>
+<meta name="description" content="Choose a year from 1978 to 2026 and see which places on UNESCO’s World Heritage List were first inscribed that year. Compare Canada with the world.">
+<link rel="canonical" href="https://coolcode.ca/townheritage/world-heritage/">
+<link rel="icon" href="../heritage.svg"><link rel="stylesheet" href="./timeline.css">
+<script type="module" src="./timeline.mjs"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
+<body><header><a href="../">← Town Heritage</a><a href="https://coolcode.ca/">CoolCode.ca</a></header>
+<main><section class="cover"><div><span>World Heritage · 1978–2026</span>
+<h1>Which places made the list that year?</h1>
+<p>Explore the year UNESCO first listed each site. Try your birth year or follow one country through time.</p></div>
+<svg viewBox="0 0 190 170" aria-hidden="true"><path d="M6 141h178V24H6Z" fill="#efdea5" stroke="#fff8e5" stroke-width="10" stroke-dasharray="5 4"/><path d="M6 124L57 48l30 36 23-24 74 63v19H6" fill="#4b807b"/><circle cx="143" cy="53" r="18" fill="#bc4e32"/><path d="M6 122q44-39 80-17t98 9v28H6" fill="#153e42"/><path d="M34 131h125M58 121h73" stroke="#efdea5" stroke-width="3"/></svg></section>
+<section class="box" id="panel" hidden>
+<div class="filters"><label>Year first listed<select id="year"></select></label><label>Country or area<select id="country"></select></label><label>Designation<select id="kind"></select></label><button id="reset">Reset</button></div>
+<div class="quick"><button id="canada">Canada, all years</button><button id="original">The first 12 sites</button><button id="shared">Shared across borders</button></div>
+<div class="hist" aria-label="Filter by inscription year" id="timeline"></div>
+<div class="ends"><b>1978</b><span id="barNote">Select a year for details</span><b>2026</b></div>
+</section>
+<div class="result"><h2 id="count" role="status">Loading the list…</h2><a id="share" hidden>Link to this view</a></div>
+<div id="places"></div><button id="more" hidden>Show more</button>
+<aside><h2>What the years mean</h2><p>The timeline groups sites on the December 2026 list by their first inscription year. It excludes delisted sites and does not reconstruct earlier editions. A shared site appears once worldwide and under each listed country. The archive links open related places in our photo collection.</p>
+<p>Adapted from <a href="https://data.unesco.org/explore/dataset/whc001/">UNESCO World Heritage List, WHC001</a>. Selected fields and grouping by CoolCode. This <a href="sites.json">data extract</a> is shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<p>Filters stay in the link. No account needed. By Jeffrey Dyer · <a href="https://github.com/jsdyer/townheritage">Source and methods</a></p></aside>
+</main></body></html>

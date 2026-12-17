@@ -5,6 +5,7 @@
 <!-- coolcode:guide -->
 Choose Halifax or Vancouver, then select a decade and open a record to see why it matched. Check the supplying institution and rights statement before reusing an image. Save records in this browser or export citations.
 Galway through historic postcards — Start at Salthill, then compare six views of the Spanish Arch. Look for changes in the people, framing and colour before trying to put the cards in order.
+Choose 1978 on the World Heritage timeline to see the first twelve sites, then narrow to Canada.
 <!-- /coolcode:guide -->
 
 ## What it does
@@ -67,3 +68,9 @@ This independent application is not endorsed by Europeana. Europeana and source 
 Tests simulate Europeana echoing a fake key in a successful response and in error JSON. The full collect/build test verifies that the fake key is absent from every published file and captured log. `X-Api-Key` is the only credential transport; raw responses are never retained.
 
 The Galway gallery credits each source in selectable text. The museum cards remain external. Only the Commons Salthill scan and three Library of Congress previews are served locally. No Europeana credentials are needed for these records.
+
+## World Heritage by year
+
+[Browse the 1978 list](https://coolcode.ca/townheritage/world-heritage/?year=1978). The timeline uses the first inscription year of each of 1,273 distinct properties present in the December 2026 UNESCO list. A shared property appears under each participating country but counts only once worldwide. The list cannot reconstruct deletions or earlier boundaries. The source's country labels work even in the absence of ISO codes. Edinburgh, Lunenburg and Amsterdam have links to the local archive browser.
+
+The data in web/world-heritage/sites.json is adapted from [UNESCO WHC001](https://data.unesco.org/explore/dataset/whc001/) and distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We selected and renamed five fields, sorted by year and site, and added a summary. Images, captions and descriptions are excluded. Europeana rights remain separate. To review a new release, run `python3 scripts/inscriptions.py` or supply a saved export path. Review totals, dates and changed site IDs before adjusting the test and edition labels. Normal Pages builds work offline.

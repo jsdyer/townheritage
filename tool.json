@@ -1,7 +1,7 @@
 {
   "id": "townheritage",
   "title": "Town Heritage",
-  "description": "Explore photographs, prints and objects linked to Canadian and European places in Europeana. Check the source and image rights for each record.",
+  "description": "Find historic images by place and discover which UNESCO World Heritage sites were first listed in a year you choose.",
   "category": "places",
   "tags": [
     "Europeana",
@@ -14,7 +14,10 @@
     "Langley",
     "Edinburgh",
     "Amsterdam",
-    "image rights"
+    "image rights",
+    "UNESCO",
+    "World Heritage",
+    "timeline"
   ],
   "icon": "landmark",
   "url": "/townheritage/",
@@ -23,7 +26,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Selected Europeana Search API image records with provider links, recorded dates and item rights.",
+    "detail": "Europeana archive records and a separate December 2026 snapshot of the UNESCO World Heritage List.",
     "cadence": "Manual captures when the place selections are reviewed. The gallery shows the capture date."
   }
 }
